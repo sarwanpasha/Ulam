@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+verification/solvers/ulam_clique
+verification/solvers/ulam_clique_bounded
+
