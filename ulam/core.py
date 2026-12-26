@@ -7,6 +7,9 @@ scale-two normalization
     d_U(sigma, tau) = 2 * (n - LCS(sigma, tau)),
 
 where LCS is the length of a longest common subsequence of the two words.
+Under this normalization every Ulam distance is even, a single relocation
+has length 2, and two permutations of weight l (that is, LIS = n - l) lie
+at distance at most 4l from each other.
 """
 
 from bisect import bisect_left
